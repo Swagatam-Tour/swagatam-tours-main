@@ -1,0 +1,20 @@
+.travelChecklist {
+  > div {
+    background-color: var(--color-tertiary);
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    overflow: hidden;
+    @include tablet {
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+    }
+  }
+}
+.dreamTourContainer {
+  overflow: hidden;
+  > div {
+    background-color: var(--color-tertiary);
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}

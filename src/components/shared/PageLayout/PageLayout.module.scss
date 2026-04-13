@@ -1,0 +1,50 @@
+.main {
+  position: relative;
+  padding-top: 97px;
+  min-height: 100vh;
+  @include laptop {
+    padding-top: 64px;
+  }
+}
+.maintenance {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  width: auto;
+  height: 32px;
+  background: #ff5521;
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 11;
+  font-size: 16px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+
+  @include tablet {
+    height: 24px;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  span {
+    display: flex;
+    cursor: pointer;
+    @extend %transition;
+    svg {
+      width: 14px;
+      height: 14px;
+      @include tablet {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    &:hover {
+      color: #402e29;
+    }
+  }
+}

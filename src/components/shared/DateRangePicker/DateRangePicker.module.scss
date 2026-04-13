@@ -1,0 +1,49 @@
+.datePickerwrapper {
+  width: 100%;
+  position: relative;
+
+  @include customMobile {
+    position: initial;
+  }
+
+  .calendar {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    z-index: 11;
+    border: 2px solid var(--neutral-900);
+    @include tablet {
+      top: 40px;
+    }
+    @include laptop {
+      width: max-content;
+      right: 0;
+      left: initial;
+    }
+    @include customMobile {
+      width: 100%;
+    }
+  }
+  .calendarIcon {
+    position: absolute;
+    right: 20px;
+    top: calc(50% - 10px);
+    @include tablet {
+      right: 12px;
+      top: calc(50% - 7px);
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+      color: var(--neutral-400);
+      @include tablet {
+        width: 14px;
+        height: 14px;
+      }
+    }
+  }
+}
+.wrapper {
+  width: 100%;
+  position: relative;
+}

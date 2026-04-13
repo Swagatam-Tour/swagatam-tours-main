@@ -1,0 +1,17 @@
+export enum APIKeysEnum {
+  COUNTRIES = 'countries',
+  TOUR = 'tour',
+  HOLIDAY_TYPES = 'holiday_types',
+  HOLIDAY_TYPE = 'holiday_type',
+  HOLIDAY_TYPE_MAIN = 'holiday_type_main',
+  HOME = 'home',
+  STATE = 'state',
+  COUNTRY = 'country',
+  FEATURED_BLOGS = 'featured_blogs',
+  SELECTED_BLOG = 'selected_blog',
+  TRUSTPILOT = 'trustPilot',
+  TRUSTPILOT_HOLIDAY_TYPE = 'trustPilot_holiday',
+  TRUSTPILOT_DESTINATION = 'trustPilot_destination',
+  TRUSTPILOT_TOUR = 'trustPilot_tour',
+  COUNTRYSTATES = 'countryStates',
+}

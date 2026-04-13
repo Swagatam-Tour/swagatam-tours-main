@@ -1,0 +1,50 @@
+.extraLinks {
+  width: 100%;
+  margin-top: 24px;
+
+  @include laptop {
+    flex-wrap: wrap !important;
+    row-gap: 42px !important;
+    margin-top: 0;
+    column-gap: 24px !important;
+  }
+
+  > div {
+    max-width: 215px;
+    flex: 1 !important;
+  }
+  .head {
+    line-height: 25.465px;
+  }
+  .link {
+    line-height: 22.4px;
+
+    p {
+      line-height: 22.4px !important;
+      @extend %transition;
+    }
+    svg {
+      @extend %transition;
+    }
+
+    &:hover {
+      p {
+        color: var(--color-primary) !important;
+      }
+      svg {
+        color: var(--color-primary) !important;
+      }
+    }
+  }
+
+  .thirdWrap {
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .email {
+      margin-top: 32px;
+    }
+  }
+}

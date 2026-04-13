@@ -1,0 +1,13 @@
+.holidayTypes {
+  .heading {
+    h2 {
+      max-width: 500px;
+    }
+  }
+}
+.slider {
+  width: 428px !important;
+  @include tablet {
+    width: 300px !important;
+  }
+}

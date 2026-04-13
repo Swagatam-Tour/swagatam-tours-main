@@ -1,0 +1,57 @@
+.pageHeading {
+  max-width: 100%;
+  text-align: center;
+  padding: 64px 16px;
+  margin: 0 auto;
+  color: var(--color-offwhite);
+  background-color: var(--color-secondary);
+  padding-top: 120px;
+  padding-bottom: 120px;
+  @include tablet {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}
+.container {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+.block {
+  margin-bottom: 48px !important;
+  h4 {
+    margin-bottom: 24px;
+  }
+  p {
+    margin-bottom: 16px;
+    @include regular;
+    font-size: 20px;
+    line-height: 28px;
+
+    @include tablet {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  ul {
+    padding-left: 48px;
+    @include tablet {
+      padding-left: 24px;
+    }
+    li {
+      list-style: auto;
+      font-size: 18px;
+      line-height: 26px;
+      &:not(:last-child) {
+        margin-bottom: 16px;
+        @include tablet {
+          margin-bottom: 12px;
+        }
+      }
+      @include tablet {
+        font-size: 12px;
+        line-height: 20px;
+      }
+    }
+  }
+}

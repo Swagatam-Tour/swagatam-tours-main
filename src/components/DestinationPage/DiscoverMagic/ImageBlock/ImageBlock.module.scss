@@ -1,0 +1,71 @@
+.imageBlock {
+  display: flex;
+  flex-wrap: wrap !important;
+  border: 2px solid var(--color-primary);
+  @include laptop {
+    flex-direction: column-reverse;
+  }
+  > div {
+    flex: 1;
+  }
+  .content {
+    .text {
+      padding: 90px;
+      @include tablet {
+        padding: 42px 24px;
+      }
+      > div {
+        @include tablet {
+          gap: 12px !important;
+        }
+        h4 {
+          @include tablet {
+            font-size: 20px;
+            line-height: 28px;
+            letter-spacing: -0.4px;
+          }
+        }
+        p {
+          @include tablet {
+            font-size: 14px !important;
+            line-height: 19.6px;
+          }
+        }
+      }
+    }
+    hr {
+      max-width: calc(100% - 64px);
+      margin: 0 auto;
+      background: linear-gradient(
+        90deg,
+        #402e29 0%,
+        #9f3819 49.5%,
+        #402e29 99%
+      );
+      height: 3px;
+      border: none;
+      width: 100%;
+    }
+  }
+
+  .image {
+    border-left: 2px solid var(--color-primary);
+    @include tablet {
+      border-bottom: 2px solid var(--color-primary);
+      border-left: none;
+      height: 268px;
+      flex: auto;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+.slider {
+  margin-top: 48px;
+  @include tablet {
+    margin-top: 24px;
+  }
+}

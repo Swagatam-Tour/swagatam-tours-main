@@ -1,0 +1,29 @@
+.wrap,
+.holiday,
+.destination {
+  position: relative;
+  height: 100%;
+  display: flex;
+}
+.visible {
+  opacity: 1 !important;
+  z-index: 9 !important;
+  pointer-events: auto !important;
+}
+.holidayDrop,
+.destinationDrop {
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+  position: absolute;
+  left: 0;
+  top: 60px;
+  width: max-content;
+  z-index: -1;
+}
+.wrap {
+  height: 100%;
+}
+.destinationDrop {
+  min-width: 800px;
+}

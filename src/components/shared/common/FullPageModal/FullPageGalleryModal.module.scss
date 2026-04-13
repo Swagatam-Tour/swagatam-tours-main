@@ -1,0 +1,107 @@
+.imagesGalleryModal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--color-offwhite);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 3;
+
+  @include tablet {
+    justify-content: flex-start;
+  }
+
+  .topSection {
+    height: 98px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    @include tablet {
+      height: 64px;
+    }
+    .header {
+      width: 100%;
+      height: 100%;
+      justify-content: space-between;
+
+      > div:first-child {
+        flex: 1;
+        overflow-x: auto;
+      }
+
+      .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        width: 24px;
+        height: 24px;
+        @extend %transition;
+
+        &:hover {
+          color: var(--color-primary);
+        }
+
+        @include tablet {
+          width: 17px;
+          height: 17px;
+          position: absolute;
+          top: 24px;
+          right: 16px;
+          svg {
+            width: 17px;
+            height: 17px;
+          }
+        }
+      }
+    }
+  }
+}
+.tabs {
+  @include tablet {
+    padding-top: 64px;
+  }
+}
+
+.groupImages {
+  margin-top: 46px;
+  height: calc(100vh - 98px);
+  overflow-y: auto;
+
+  @include tablet {
+    height: calc(100vh - 120px);
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding-bottom: 24px;
+    @include tablet {
+    }
+    > div {
+      max-height: 355px;
+      height: 25vw;
+
+      &:last-child {
+        @include tablet {
+          padding-bottom: 24px;
+        }
+      }
+
+      @include tablet {
+        max-height: 300px;
+        height: 300px;
+        min-height: 300px;
+      }
+    }
+    @include tablet {
+      grid-template-columns: repeat(1, 1fr);
+      gap: 16px;
+    }
+  }
+}

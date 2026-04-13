@@ -1,0 +1,35 @@
+.wrapper {
+  background-color: var(--color-secondary);
+  padding: 48px;
+
+  @include tablet {
+    padding: 48px 16px;
+  }
+
+  .form {
+    flex-wrap: wrap !important;
+    @include laptop {
+      flex-direction: column !important;
+    }
+    > div {
+      flex: 1;
+      @include laptop {
+        width: 100%;
+      }
+    }
+    form {
+      @include laptop {
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+  }
+}
+.contact {
+  > div {
+    @include tablet {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+}

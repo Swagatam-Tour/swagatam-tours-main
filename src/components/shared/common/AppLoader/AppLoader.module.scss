@@ -1,0 +1,45 @@
+.loaderWrap {
+  width: 100%;
+  padding: 64px 0;
+  height: 100vh;
+  position: relative;
+
+  h6 {
+    color: var(--color-primary);
+    @include medium;
+  }
+  @include tablet {
+    padding: 24px 0;
+  }
+  .logo {
+    svg {
+      width: 80px;
+      height: 80px;
+      @include tablet {
+        width: 64px;
+        height: 64px;
+      }
+    }
+  }
+  .box {
+    svg {
+      min-width: 70px;
+      width: 70px;
+      height: 70px;
+      margin-top: -24px;
+      @include tablet {
+        width: 54px;
+        height: 54px;
+        margin-top: -16px;
+      }
+    }
+  }
+}
+.bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0%;
+  height: 100%;
+  background-color: var(--color-primary);
+}

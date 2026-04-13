@@ -1,0 +1,57 @@
+.arrow {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--color-offwhite);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  position: absolute;
+  z-index: 1;
+  top: calc(50% - 29px);
+  filter: drop-shadow(-5px 2px 20px rgba(95, 70, 52, 0.4));
+  cursor: pointer;
+  border: 2px solid var(--color-offwhite);
+  @extend %transition;
+
+  @include tablet {
+    display: none !important;
+  }
+
+  svg {
+    width: 26px;
+    height: 24px;
+    @extend %transition;
+
+    @include tablet {
+      width: 18px;
+      height: 20px;
+    }
+  }
+
+  &:hover {
+    border: 2px solid var(--color-primary);
+
+    svg {
+      width: 22px;
+      height: 20px;
+    }
+  }
+}
+.arrow.prev {
+  left: 56px;
+  svg {
+    transform: rotate(-180deg);
+    will-change: transform;
+  }
+}
+.arrow.next {
+  right: 56px;
+}
+.hide {
+  display: none;
+}
+.show {
+  display: flex;
+}

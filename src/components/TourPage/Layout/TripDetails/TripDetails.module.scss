@@ -1,0 +1,31 @@
+.tripDetails {
+  .counts {
+    flex-wrap: wrap !important;
+    margin-bottom: 32px;
+
+    @include tablet {
+      gap: 24px;
+    }
+
+    .item {
+      color: var(--neutral-900);
+      svg {
+        width: 24px;
+        height: 24px;
+        color: var(--color-primary);
+
+        @include tablet {
+          width: 20px;
+          height: 20px;
+        }
+      }
+      h6 {
+        @include tablet {
+          font-size: 14px !important;
+          line-height: 19.6px;
+          letter-spacing: 0.28px;
+        }
+      }
+    }
+  }
+}

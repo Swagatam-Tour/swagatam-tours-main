@@ -1,0 +1,29 @@
+.block {
+  color: var(--neutral-400);
+
+  p {
+    @include regular;
+    @include tablet {
+      font-size: 10px;
+      line-height: 13.665px;
+      letter-spacing: -0.195px;
+    }
+  }
+  h6 {
+    @include semibold;
+    @include tablet {
+      font-size: 12px;
+      line-height: 15.861px;
+    }
+  }
+  .bullet {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: var(--neutral-900);
+    margin-top: 6px;
+    @include tablet {
+      margin-top: 4px;
+    }
+  }
+}

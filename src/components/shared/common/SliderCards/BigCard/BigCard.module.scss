@@ -1,0 +1,114 @@
+.card {
+  width: 100%;
+  border: 2px solid var(--color-primary);
+  padding: 15px;
+  @include tablet {
+    padding: 12px;
+  }
+
+  .imageWrap {
+    width: 100%;
+    height: 534px;
+    position: relative;
+    margin-bottom: 15px;
+    overflow: hidden;
+
+    @include tablet {
+      height: 334px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      background-color: var(--color-primary);
+      padding: 10px 12px;
+      position: absolute;
+      top: 0;
+      right: 0;
+      @include tablet {
+        display: none;
+      }
+      p {
+        color: var(--color-offwhite);
+      }
+    }
+
+    .image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      @extend %imageZoomTransition;
+    }
+  }
+
+  .content {
+    h4 {
+      width: 100%;
+      text-align: left;
+      padding-top: 13px;
+      padding-bottom: 13px;
+      color: var(--neutral-900);
+      @extend %transition;
+
+      @include tablet {
+        padding-bottom: 0;
+        padding-top: 4px;
+        font-size: 16px;
+      }
+    }
+    h6 {
+      width: 100%;
+      text-align: left;
+      color: var(--neutral-900);
+      max-width: 600px;
+      @include regular;
+      line-height: 28px;
+      letter-spacing: -0.4px;
+      margin-top: -8px;
+      @include ellipsis;
+      @include tablet {
+        padding-bottom: 0;
+        padding-top: 4px;
+        font-size: 12px;
+        max-width: 100%;
+        line-height: 16.8px;
+        letter-spacing: -0.24px;
+        margin-top: 0;
+      }
+    }
+    .image {
+      margin-right: 20px;
+
+      svg {
+        width: 22px;
+        height: 20px;
+      }
+
+      @include laptop {
+        display: none;
+      }
+    }
+
+    &.darkBg {
+      h4,
+      h6 {
+        color: var(--color-offwhite);
+      }
+    }
+  }
+
+  &.linkCard {
+    &:hover {
+      .imageWrap {
+        @extend %imageZoomTransition;
+        .image {
+          @extend %imageZoom;
+        }
+      }
+      .content {
+        h4 {
+          color: var(--color-primary) !important;
+        }
+      }
+    }
+  }
+}

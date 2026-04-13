@@ -1,0 +1,49 @@
+.newsletter {
+  padding: 25px 31px;
+  background-color: var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 500px;
+  min-width: 400px;
+  width: 100%;
+
+  @include tablet {
+    max-width: 100%;
+    min-width: 100%;
+  }
+
+  .buttonWrap {
+    @include tablet {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      line-height: normal;
+      svg {
+        transition: transform 0.3s ease-in-out;
+      }
+
+      &:hover {
+        svg {
+          transform: rotate(45deg);
+          will-change: transform;
+        }
+      }
+
+      &.activeState {
+        background-color: var(--color-offwhite);
+        color: var(--color-primary);
+      }
+    }
+  }
+
+  .heading {
+    color: var(--color-offwhite);
+  }
+}

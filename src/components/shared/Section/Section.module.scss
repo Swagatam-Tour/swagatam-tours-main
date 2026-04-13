@@ -1,0 +1,9 @@
+.section {
+  max-width: var(--section-width);
+  padding: 0 40px;
+  margin: 0 auto;
+  width: 100%;
+  @include tablet {
+    padding: 0 16px;
+  }
+}

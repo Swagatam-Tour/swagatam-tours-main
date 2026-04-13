@@ -1,0 +1,11 @@
+.text {
+  text-transform: uppercase;
+  padding: 12px;
+  background-color: var(--color-tertiary);
+  color: var(--color-offwhite);
+
+  @include tablet {
+    font-size: 12px !important;
+    padding: 8px;
+  }
+}

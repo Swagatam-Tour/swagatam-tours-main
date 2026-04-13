@@ -1,0 +1,199 @@
+.block {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  align-items: center;
+  padding: 110px 0;
+
+  @include tablet {
+    flex-direction: column;
+    gap: 64px;
+    padding: 0;
+    padding-top: 48px;
+  }
+  > div {
+    flex: 1;
+  }
+
+  .content {
+    max-width: 50%;
+    @include tablet {
+      max-width: 100%;
+    }
+
+    h1 {
+      margin-bottom: 32px;
+      @include laptop {
+        font-size: 48px;
+        line-height: normal;
+      }
+
+      @include tablet {
+        max-width: 100%;
+        margin-bottom: 24px;
+      }
+    }
+    h6 {
+      color: var(--black-80);
+      line-height: 30px;
+      letter-spacing: 0.2px;
+
+      @include tablet {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 19.103px;
+      }
+    }
+    .link {
+      margin-top: 32px;
+      width: max-content;
+    }
+  }
+
+  &.block2 {
+    flex-direction: row-reverse;
+
+    @include tablet {
+      flex-direction: column;
+      margin-top: 64px;
+    }
+    .image {
+      @include tablet {
+        display: none;
+      }
+      .wrap {
+        border: 2px solid var(--color-primary);
+        border-radius: 300px;
+        width: max-content;
+        position: relative;
+        .inner {
+          max-height: 633px;
+          max-width: 472px;
+          width: 33vw;
+          height: 45vw;
+          margin: 20px;
+          border-radius: 300px;
+          overflow: hidden;
+          @include tablet {
+          }
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+      }
+
+      .star1,
+      .star2 {
+        width: 28px;
+        height: 28px;
+        position: absolute;
+
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      .star1 {
+        top: 36%;
+        left: -15px;
+      }
+      .star2 {
+        top: 50%;
+        right: -15px;
+      }
+    }
+  }
+
+  &.block1 {
+    position: relative;
+
+    .image {
+      @include tablet {
+        padding-bottom: 64px;
+      }
+      .wrap {
+        border: 2px solid var(--color-primary);
+        width: max-content;
+        position: absolute;
+        bottom: -112px;
+        right: 0;
+        background-color: var(--color-offwhite);
+
+        @include tablet {
+          position: relative;
+          bottom: initial;
+          right: initial;
+        }
+
+        .star1 {
+          position: absolute;
+          top: -26px;
+          left: -26px;
+          width: 50px;
+          height: 50px;
+          @include tablet {
+            width: 24px;
+            height: 24px;
+            top: -13px;
+            left: -13px;
+          }
+          svg {
+            width: 50px;
+            height: 50px;
+
+            @include tablet {
+              width: 24px;
+              height: 24px;
+            }
+          }
+        }
+        .star2 {
+          position: absolute;
+          bottom: -17px;
+          right: -17px;
+          width: 32px;
+          height: 32px;
+          @include tablet {
+            width: 24px;
+            height: 24px;
+            bottom: -13px;
+            right: -13px;
+          }
+          svg {
+            width: 32px;
+            height: 32px;
+            @include tablet {
+              width: 24px;
+              height: 24px;
+            }
+          }
+        }
+
+        .inner {
+          max-width: 567px;
+          max-height: 600px;
+          width: 33vw;
+          height: 45vw;
+          margin: 20px;
+          overflow: hidden;
+
+          @include tablet {
+            margin: 12px;
+            max-width: 280px;
+            min-width: 280px;
+            min-height: 350px;
+          }
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+  }
+}

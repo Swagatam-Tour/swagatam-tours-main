@@ -1,0 +1,61 @@
+.label {
+  position: relative;
+}
+.checkmark {
+  height: 64px;
+  border: 2px solid var(--neutral-900);
+  width: 100%;
+  color: var(--neutral-900);
+
+  font-size: 18px;
+  line-height: 21.6px;
+  letter-spacing: 0.36px;
+  @include medium;
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  z-index: 1;
+  position: relative;
+  gap: 10px;
+  padding: 6px 16px;
+  @extend %transition;
+
+  &:hover {
+    border: 2px solid var(--color-primary);
+    background-color: var(--color-primary);
+    color: var(--color-offwhite);
+
+    @include tablet {
+      border: 2px solid var(--neutral-900);
+      background-color: transparent;
+      color: var(--neutral-900);
+    }
+  }
+  p {
+    margin: 0 !important;
+  }
+}
+
+.label input:checked ~ .checkmark {
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-offwhite);
+}
+input:disabled ~ .checkmark {
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+.label input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  left: 0;
+  top: 0;
+  height: 100%;
+  &:disabled {
+    cursor: not-allowed;
+  }
+}

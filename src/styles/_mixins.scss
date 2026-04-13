@@ -1,0 +1,78 @@
+$screens: (
+  customMobile: 440px,
+  mobile: 576px,
+  tablet: 768px,
+  laptop: 1024px,
+  desktop: 1440px,
+  fourk: 1441px,
+  smallDesktop: 1199px,
+);
+
+@mixin customMobile {
+  @media (max-width: map-get($screens, customMobile)) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: map-get($screens, mobile)) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: map-get($screens, tablet)) {
+    @content;
+  }
+}
+
+@mixin laptop {
+  @media (max-width: map-get($screens, laptop)) {
+    @content;
+  }
+}
+
+@mixin midlaptop {
+  @media (max-width: #{map-get($screens, laptop) - 1}) {
+    @content;
+  }
+}
+@mixin smallDesktop {
+  @media (max-width: #{map-get($screens, smallDesktop)}) {
+    @content;
+  }
+}
+
+@mixin fourk {
+  @media (min-width: map-get($screens, fourk)) {
+    @content;
+  }
+}
+
+@mixin ellipsis($lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+%imageZoom {
+  transform: scale(1.08);
+}
+%imageZoomTransition {
+  transition: all 0.5s ease-in-out;
+}
+
+%transitionIn {
+  transition: all 0.3s ease-in;
+}
+%transitionOut {
+  transition: all 0.3s ease-out;
+}
+%transition {
+  transition: all 0.3s ease-in-out;
+}
+%nouserselect {
+  user-select: none;
+}

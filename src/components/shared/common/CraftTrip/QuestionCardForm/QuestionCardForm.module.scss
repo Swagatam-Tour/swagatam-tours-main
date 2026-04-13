@@ -1,0 +1,62 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+
+  margin-top: 64px;
+
+  @include tablet {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 0;
+  }
+  p {
+    margin: 40px 0 96px 0;
+
+    @include tablet {
+      margin: 24px 0 60px 0;
+    }
+  }
+
+  a {
+    width: max-content;
+  }
+
+  &.visible {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+  }
+}
+
+.grid {
+  @include tablet {
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 16px;
+    row-gap: 16px;
+  }
+  .form {
+    margin-top: 0 !important;
+    padding-left: 0;
+    padding-right: 0;
+
+    > div > div {
+      padding-left: 0;
+      padding-right: 0;
+
+      &:last-child {
+        justify-content: flex-start !important;
+      }
+    }
+  }
+}
+.form {
+  min-height: auto !important;
+}

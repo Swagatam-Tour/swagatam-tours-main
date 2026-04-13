@@ -1,0 +1,70 @@
+.socials {
+  display: grid;
+  grid-template-columns: 25% 48% 25%;
+  gap: 1%;
+  padding: 95px 0 0px 0;
+  background-color: var(--color-offwhite);
+
+  @include tablet {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 35px;
+    padding: 92px 0 0px 0;
+  }
+
+  .middleWrap {
+    flex: 1;
+    @include laptop {
+      gap: 16px !important;
+    }
+    .link {
+      p {
+        @extend %transition;
+        text-decoration: underline;
+      }
+
+      &:hover {
+        color: var(--color-primary) !important;
+        p {
+          color: var(--color-primary) !important;
+        }
+      }
+    }
+  }
+
+  .text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    @include tablet {
+      justify-content: center;
+    }
+  }
+
+  .icons {
+    > a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: none;
+      svg {
+        @extend %transition;
+      }
+
+      &:hover {
+        svg {
+          color: var(--color-primary);
+        }
+      }
+    }
+    @include tablet {
+      justify-content: center !important;
+      grid-row: 2 / span 3;
+    }
+  }
+
+  p {
+    @include tablet {
+      text-align: center;
+    }
+  }
+}

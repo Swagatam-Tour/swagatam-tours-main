@@ -1,0 +1,70 @@
+.imagesGalleryModal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--color-offwhite);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 3;
+  overflow-y: auto;
+  padding-bottom: 48px;
+
+  @include tablet {
+    justify-content: flex-start;
+  }
+
+  .topSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+    .header {
+      width: 100%;
+      height: 100%;
+      justify-content: space-between;
+      padding-top: 82px;
+
+      @include tablet {
+        padding-top: 48px;
+      }
+
+      > div:first-child {
+        flex: 1;
+        overflow-x: auto;
+      }
+
+      .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        width: 24px;
+        height: 24px;
+        @extend %transition;
+
+        &:hover {
+          color: var(--color-primary) !important;
+        }
+
+        @include tablet {
+          width: 17px;
+          height: 17px;
+
+          svg {
+            width: 17px;
+            height: 17px;
+          }
+        }
+      }
+    }
+  }
+}
+.tabs {
+  @include tablet {
+    padding-top: 64px;
+  }
+}

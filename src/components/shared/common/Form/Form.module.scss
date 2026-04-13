@@ -1,0 +1,347 @@
+.form {
+  padding: 52px 0;
+  background-color: var(--color-offwhite);
+  border-radius: 4px;
+  max-width: 600px;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  min-height: 591px;
+  @include tablet {
+    padding: 32px 0;
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .heading {
+    padding-bottom: 16px;
+    margin-bottom: 30px;
+    position: relative;
+    padding-left: 32px;
+    padding-right: 32px;
+    @include tablet {
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+    }
+
+    hr {
+      position: absolute;
+      bottom: 0;
+      // left: 0;
+      width: calc(100% - 108px);
+      height: 2px;
+      border: none;
+      background: linear-gradient(-90deg, #fdf9f6 0%, #ff4208 50%);
+      @include tablet {
+        width: calc(100% - 64px);
+      }
+    }
+    .star {
+      width: 20px;
+      height: 20px;
+      @include tablet {
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+
+  .inputWrapper {
+    width: 100%;
+    display: grid;
+    align-items: center;
+
+    & > * {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    input {
+      position: relative;
+      border: 1px solid var(--neutral-100);
+      border-radius: 4px;
+      outline: none;
+      background-color: transparent;
+      padding: 18px;
+      z-index: 0;
+      font-size: 16px;
+
+      @include tablet {
+        padding: 12px 13px;
+        font-size: 12px;
+      }
+
+      &:focus {
+        border-color: var(--color-primary);
+      }
+      &:focus ~ span {
+        transform: translateY(-26px);
+        padding: 0 0.25rem;
+        margin-left: 12px;
+        font-size: 12px;
+        @include tablet {
+          transform: translateY(-20px);
+          font-size: 10px;
+        }
+      }
+    }
+
+    sup {
+      color: var(--color-primary);
+    }
+
+    span {
+      width: max-content;
+      background-color: var(--color-offwhite);
+      margin-left: 18px;
+      transition: transform 0.2s;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: -0.32px;
+      color: var(--neutral-400);
+      @include tablet {
+        font-size: 12px;
+        letter-spacing: -0.24px;
+      }
+    }
+  }
+  .couple {
+    width: 100%;
+    flex-wrap: wrap !important;
+    @include tablet {
+      flex-direction: column !important;
+    }
+    > div {
+      flex: 1;
+    }
+  }
+  .button {
+    margin-top: 16px;
+    button {
+      height: 56px;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 24px;
+      letter-spacing: -0.4px;
+      @include medium;
+
+      @include tablet {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 16.8px;
+        letter-spacing: -0.28px;
+        height: 40px;
+      }
+    }
+  }
+}
+
+.priceWrap {
+  margin-bottom: 28px;
+  padding: 0 32px;
+
+  p {
+    color: var(--neutral-400);
+    line-height: 19.2px;
+    letter-spacing: -0.32px;
+
+    @include tablet {
+      font-size: 14px;
+    }
+  }
+
+  > div {
+    display: flex;
+    align-items: flex-end;
+    margin-top: 12px;
+
+    h3 {
+      line-height: 24.48px;
+      @include tablet {
+        font-size: 24px;
+        line-height: 21.28px;
+      }
+    }
+
+    h6 {
+      @include tablet {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+.travellersWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--neutral-100);
+  border-radius: 4px;
+  width: 100%;
+
+  > div {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  span {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    color: var(--neutral-400);
+    @include regular;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19.2px;
+    letter-spacing: -0.32px;
+    text-align: center;
+
+    @include tablet {
+      height: 40px;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 14.4px;
+    }
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+
+    path {
+      stroke: var(--neutral-400);
+    }
+  }
+  .minus {
+    display: flex;
+    margin-left: 16px;
+  }
+  .plus {
+    display: flex;
+    margin-right: 16px;
+  }
+
+  .travelInput input {
+    border: none;
+    text-align: center;
+  }
+}
+
+.labelWrap {
+  position: relative;
+  width: 100%;
+  .span {
+    width: max-content;
+    position: absolute;
+    background-color: var(--color-offwhite);
+    margin-left: 18px;
+    transition: transform 0.2s;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: -0.32px;
+    color: var(--neutral-400);
+    z-index: -1;
+    top: calc(50% - 9.5px);
+    @include tablet {
+      font-size: 12px;
+      letter-spacing: -0.24px;
+      top: calc(50% - 7px);
+    }
+  }
+
+  .hasContentTravelleres {
+    transform: translateY(-24px);
+    padding: 0 0.25rem;
+    margin-left: 12px;
+    font-size: 12px;
+    z-index: 2;
+    @include tablet {
+      transform: translateY(-18px);
+      font-size: 10px;
+    }
+  }
+}
+
+.number {
+  width: 100%;
+  .phoneInput {
+    border: 1px solid var(--neutral-100) !important;
+    border-radius: 4px !important;
+    background-color: transparent !important;
+    line-height: 22.4px;
+    @include medium;
+    font-size: 16px !important;
+    width: 100% !important;
+    height: 55px !important;
+
+    @include tablet {
+      height: 40px !important;
+      font-size: 12px !important;
+    }
+  }
+
+  .wrap {
+    position: relative;
+    width: 100%;
+    z-index: 3;
+  }
+  .span {
+    width: max-content;
+    position: absolute;
+    background-color: var(--color-offwhite);
+    margin-left: 52px;
+    transition: transform 0.2s;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: -0.32px;
+    color: var(--neutral-400);
+    z-index: -1;
+    top: calc(50% - 9.5px);
+    @include tablet {
+      font-size: 12px;
+      letter-spacing: -0.24px;
+      top: calc(50% - 7px);
+    }
+  }
+
+  .hasContent {
+    transform: translateY(-24px);
+    padding: 0 0.25rem;
+    margin-left: 12px;
+    font-size: 12px;
+    z-index: 2;
+    @include tablet {
+      transform: translateY(-18px);
+      font-size: 10px;
+    }
+  }
+}
+
+:global {
+  .flag-dropdown {
+    background-color: transparent !important;
+  }
+}
+
+.destinationSelect {
+  width: 100%;
+}
+.formWrapper {
+  > div {
+    padding: 0 32px;
+    width: 100%;
+  }
+}
+.relative {
+  position: relative;
+}

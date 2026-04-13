@@ -1,0 +1,44 @@
+.progressBar {
+  background-color: var(--color-primary);
+  width: 100%;
+  height: 78px;
+
+  .progress {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    .lineWrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      margin: 0 5px;
+
+      &:first-child {
+        .line {
+          background: linear-gradient(90deg, #ff4208 0%, #ffffff 99%);
+        }
+      }
+
+      svg {
+        margin: 0 0px 0 10px;
+        min-width: 30px;
+        min-height: 30px;
+        opacity: 1;
+        @extend %transition;
+        path {
+          fill: var(--color-offwhite);
+        }
+      }
+
+      .line {
+        background-color: var(--neutral-100);
+        height: 3px;
+        width: 100%;
+        &.activeLine {
+          background-color: var(--color-offwhite) !important;
+        }
+      }
+    }
+  }
+}

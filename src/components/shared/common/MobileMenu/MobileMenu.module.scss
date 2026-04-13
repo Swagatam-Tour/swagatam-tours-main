@@ -1,0 +1,26 @@
+.mobileMenu {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  padding: 0 16px;
+}
+.destinationSlide,
+.holidaySlide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: max-content;
+  background-color: var(--color-offwhite);
+  height: 100%;
+  overflow-y: auto;
+  transform: translateX(100%);
+  z-index: 1;
+  @extend %transition;
+  &.slideIn {
+    transform: translateX(0%);
+  }
+}
+.destinationSlide {
+  padding-bottom: 16px;
+}

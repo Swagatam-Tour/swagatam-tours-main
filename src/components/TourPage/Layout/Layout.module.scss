@@ -1,0 +1,119 @@
+.layout {
+  display: flex;
+  gap: 32px;
+
+  @include laptop {
+    flex-direction: column;
+  }
+  .left {
+    flex: 1;
+    .tabContent {
+      .amenities {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+      }
+    }
+  }
+  .right {
+    width: 554px;
+    display: flex;
+    justify-content: flex-end;
+
+    @include laptop {
+      width: 100%;
+    }
+    .Tourform {
+      border: 2px solid var(--neutral-900);
+      border-radius: 4px;
+      max-width: 431px;
+      height: fit-content;
+      position: sticky;
+      top: 124px;
+      // padding: 32px;
+      .tourFormButton {
+        width: 100%;
+      }
+      @include laptop {
+        max-width: 100%;
+      }
+
+      .tourFormCouple {
+        flex-direction: column !important;
+      }
+    }
+  }
+}
+
+.section {
+  padding: 42px 0;
+
+  @include tablet {
+    padding: 32px 0;
+  }
+
+  &.details {
+    padding-bottom: 0;
+  }
+}
+
+.smallHeading {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.4px;
+  @include bold;
+  margin-bottom: 32px;
+
+  @include tablet {
+    font-size: 16px;
+    font-style: normal;
+    line-height: 22.4px;
+    letter-spacing: 0.32px;
+    margin-bottom: 16px;
+  }
+}
+
+.bigHeading {
+  font-size: 24px;
+  line-height: 26.4px;
+  @include bold;
+  margin-bottom: 32px;
+  @include semibold;
+
+  @include tablet {
+    font-size: 16px;
+    line-height: 22.4px;
+    letter-spacing: 0.32px;
+    margin-bottom: 16px;
+  }
+}
+
+.downloadTrip {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  padding: 2px;
+  min-height: auto;
+  position: relative;
+  margin-right: 26px;
+  @include tablet {
+    font-size: 12px;
+  }
+  &::after {
+    display: none;
+  }
+  &:hover {
+    background-color: transparent !important;
+    color: var(--neutral-900) !important;
+    border-color: var(--neutral-900) !important;
+  }
+  svg {
+    position: absolute;
+    right: -26px;
+  }
+  &:focus {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+  }
+}

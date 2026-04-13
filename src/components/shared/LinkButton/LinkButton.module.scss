@@ -1,0 +1,227 @@
+.button {
+  font-size: 20px;
+  font-style: normal;
+  line-height: 24px;
+  @include medium;
+  border: 1px solid var(--color-primary);
+  min-height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-primary);
+  color: var(--color-offwhite);
+  padding: 0 38px;
+  outline: none;
+  cursor: pointer;
+  transition: color 0.3s ease-out;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    z-index: -1;
+    transition: all 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+    background-color: var(--color-offwhite);
+  }
+  @include tablet {
+    padding: 0 22px;
+    font-size: 14px;
+    min-height: 48px;
+    gap: 8px;
+  }
+
+  svg {
+    @extend %transition;
+    path {
+      @extend %transition;
+    }
+  }
+
+  &:hover {
+    color: var(--color-primary);
+
+    &::after {
+      width: 100%;
+    }
+
+    svg {
+      transform: rotate(45deg);
+      will-change: transform;
+
+      path {
+        stroke: var(--color-primary);
+      }
+    }
+  }
+
+  &:focus {
+    outline: none;
+    border: 1px solid var(--color-primary);
+  }
+
+  svg path {
+    stroke: var(--color-offwhite);
+  }
+
+  &.white {
+    background-color: var(--color-offwhite);
+    color: var(--color-primary);
+    border: 1px solid var(--color-offwhite);
+
+    &::after {
+      background-color: var(--color-primary);
+    }
+
+    svg path {
+      stroke: var(--color-primary);
+    }
+    &:hover {
+      color: var(--color-offwhite);
+
+      &::after {
+        width: 100%;
+      }
+
+      svg path {
+        stroke: var(--color-offwhite);
+      }
+    }
+  }
+
+  &.outlined {
+    background-color: transparent;
+    color: var(--color-primary);
+
+    &::after {
+      background-color: var(--color-primary);
+    }
+
+    svg path {
+      stroke: var(--color-primary);
+    }
+
+    &:hover {
+      color: var(--color-offwhite);
+
+      &::after {
+        width: 100%;
+      }
+
+      svg path {
+        stroke: var(--color-offwhite);
+      }
+    }
+  }
+  &.outlinedWhite {
+    border: 1px solid var(--color-offwhite);
+    color: var(--color-offwhite);
+    background-color: transparent;
+
+    &::after {
+      background-color: var(--color-offwhite);
+    }
+
+    svg path {
+      stroke: var(--color-offwhite);
+    }
+
+    &:hover {
+      color: var(--color-primary);
+
+      &::after {
+        width: 100%;
+      }
+
+      svg path {
+        stroke: var(--color-primary);
+      }
+    }
+  }
+  &.outlinedBlack {
+    background-color: transparent;
+    border: 1px solid var(--neutral-900);
+    color: var(--neutral-900);
+
+    &::after {
+      background-color: var(--neutral-900);
+    }
+
+    svg path {
+      stroke: var(--neutral-900);
+    }
+    &:hover {
+      color: var(--color-offwhite);
+
+      &::after {
+        width: 100%;
+      }
+
+      svg path {
+        stroke: var(--color-offwhite);
+      }
+    }
+  }
+}
+.singleBorder {
+  border: none;
+  position: relative;
+  padding: 0;
+
+  &:focus {
+    border: none !important;
+  }
+  &::after {
+    display: none;
+  }
+
+  &:hover {
+    background-color: transparent !important;
+    color: var(--neutral-900) !important;
+
+    svg path {
+      stroke: var(--neutral-900) !important;
+    }
+    &::before {
+      background-color: var(--neutral-900);
+    }
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-primary);
+    height: 2px;
+    @extend %transition;
+
+    @include tablet {
+      bottom: 0;
+    }
+  }
+}
+
+
+
+
+whatsapp {
+  min-width: 16px;
+  width: 24px;
+  height: 24px;
+
+  path {
+  }
+
+  @include tablet {
+    width: 18px;
+    height: 18px;
+  }
+}
+

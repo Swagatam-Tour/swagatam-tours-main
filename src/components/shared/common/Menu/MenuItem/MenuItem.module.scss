@@ -1,0 +1,22 @@
+.menuItem {
+  cursor: pointer;
+  p {
+    white-space: nowrap;
+    @extend %transition;
+  }
+  svg path {
+    @extend %transition;
+  }
+}
+.hover {
+  color: var(--color-primary) !important;
+}
+.hover + svg {
+  transform: rotate(-180deg);
+  will-change: transform;
+
+  @extend %transition;
+  path {
+    stroke: var(--color-primary) !important;
+  }
+}

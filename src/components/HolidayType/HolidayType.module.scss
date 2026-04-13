@@ -1,0 +1,16 @@
+.pageHeading {
+  max-width: 778px;
+  text-align: center;
+  padding: 64px 16px;
+  margin: 0 auto;
+}
+.notSureContainer {
+  overflow: hidden;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  > div {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    background-color: var(--color-tertiary);
+  }
+}

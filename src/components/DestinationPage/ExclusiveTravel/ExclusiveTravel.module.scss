@@ -1,0 +1,87 @@
+.exclusiveSlider {
+  :global(.swiper) {
+    padding-bottom: 84px;
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+    @include tablet {
+      padding-bottom: 32px;
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+    }
+  }
+  :global {
+    .swiper-pagination {
+      position: absolute;
+      bottom: 19px !important;
+      right: 0 !important;
+      left: 0 !important;
+      margin: 0 auto;
+      bottom: 5px !important;
+
+      @include tablet {
+      }
+    }
+    .swiper-pagination-bullet {
+      height: 4px;
+      border-radius: 0;
+      width: 20px;
+      background: var(--color-primary);
+      margin: 0 2px !important;
+      opacity: 0.5;
+      @include tablet {
+        height: 2px;
+        width: 10px;
+        margin: 0 1px !important;
+      }
+    }
+    .swiper-pagination-bullet-active {
+      background: var(--color-primary);
+      width: 40px;
+      opacity: 1;
+      @include tablet {
+        width: 15px;
+      }
+    }
+  }
+  .navigation {
+    top: initial !important;
+    filter: none;
+    border: 2px solid var(--color-primary);
+    bottom: 0px;
+    transition: border 0.3s ease-in-out;
+
+    svg path {
+      @extend %transition;
+    }
+
+    &:hover {
+      border: 2px solid var(--neutral-900);
+      svg {
+        path {
+          stroke: var(--neutral-900) !important;
+          &:last-child {
+            stroke: transparent !important;
+            fill: var(--neutral-900) !important;
+          }
+        }
+      }
+    }
+
+    @include tablet {
+      display: none;
+    }
+
+    &:nth-of-type(1) {
+      left: 56px;
+    }
+    &:nth-of-type(2) {
+      right: 56px;
+    }
+  }
+}
+.slider {
+  width: 875px !important;
+  @include tablet {
+    width: 300px !important;
+  }
+}

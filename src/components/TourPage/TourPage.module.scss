@@ -1,0 +1,26 @@
+.dreamTourContainer {
+  overflow: hidden;
+  > div {
+    background-color: var(--color-tertiary);
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
+.thingsContainer {
+  padding-bottom: 0 !important;
+}
+.realStoriesContainer {
+  background-color: var(--color-secondary);
+
+  .realStories {
+    h2 {
+      color: var(--color-offwhite);
+    }
+  }
+}
+.tourPage {
+  @include laptop {
+    overflow: hidden;
+    position: relative;
+  }
+}

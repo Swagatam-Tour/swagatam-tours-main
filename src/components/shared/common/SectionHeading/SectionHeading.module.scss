@@ -1,0 +1,40 @@
+.heading {
+  text-align: center;
+  letter-spacing: -0.96px;
+  line-height: 57.6px;
+  max-width: 700px;
+  flex-direction: column;
+  display: flex;
+
+  @include tablet {
+    line-height: 30.8px;
+    @include semibold;
+    max-width: 100%;
+  }
+}
+.sectionHeading {
+  margin-bottom: 64px;
+  overflow: hidden;
+  @include tablet {
+    justify-content: space-between !important;
+    margin-bottom: 32px;
+    gap: 12px !important;
+  }
+}
+.rightImage {
+  transform: rotate(-180deg);
+  will-change: transform;
+  @include tablet {
+    margin-right: -40px;
+  }
+}
+img {
+  @include tablet {
+    width: 80px;
+  }
+}
+.leftImage {
+  @include tablet {
+    margin-left: -40px;
+  }
+}

@@ -1,0 +1,56 @@
+.headingWrap {
+  .ratingWrap {
+    h2 {
+      @include medium;
+      @include tablet {
+        font-size: 24px !important;
+        line-height: 28.8px;
+        letter-spacing: -0.48px;
+      }
+    }
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 24px;
+
+      @include tablet {
+        margin-top: 16px;
+      }
+
+      h6 {
+        @include tablet {
+          font-size: 16px;
+          line-height: 19.2px;
+          letter-spacing: -0.32px;
+        }
+      }
+
+      > div,
+      a {
+        color: var(--color-primary);
+        svg {
+          width: 24px;
+          height: 24px;
+
+          @include tablet {
+            width: 16px;
+            height: 16px;
+          }
+        }
+      }
+      a {
+        @extend %transition;
+        &:hover {
+          color: var(--neutral-900);
+        }
+      }
+      .dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: var(--black-60);
+      }
+    }
+  }
+}

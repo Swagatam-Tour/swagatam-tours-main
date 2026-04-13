@@ -1,0 +1,24 @@
+.loaderWrap {
+  width: 100%;
+  padding: 64px 0;
+  height: calc(100vh - 97px);
+
+  @include laptop {
+    height: calc(100vh - 64px) !important;
+  }
+
+  svg {
+    min-width: 70px;
+    width: 70px;
+    height: 70px;
+    margin-top: -24px;
+    @include tablet {
+      width: 54px;
+      height: 54px;
+      margin-top: -16px;
+    }
+  }
+  @include tablet {
+    padding: 24px 0;
+  }
+}

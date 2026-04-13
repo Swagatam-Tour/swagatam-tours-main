@@ -1,0 +1,40 @@
+.amenities {
+  color: var(--black-60);
+
+  @include tablet {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+  }
+
+  .imageIcon {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+
+    @include tablet {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  h6 {
+    color: var(--neutral-800);
+    line-height: 24px;
+
+    @include tablet {
+      font-size: 14px;
+      line-height: 16.8px;
+    }
+  }
+
+  p {
+    line-height: 16.8px;
+    margin-top: 4px;
+
+    @include tablet {
+      font-size: 12px;
+      line-height: 15.6px;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+.querySent {
+  margin-top: 48px;
+  padding: 0 24px;
+  @include tablet {
+    gap: 8px !important;
+  }
+
+  svg {
+    width: 100px;
+    height: 100px;
+    @include tablet {
+      width: 20%;
+      height: auto;
+    }
+  }
+
+  p {
+    text-align: center;
+    line-height: 25.2px;
+    @include tablet {
+      line-height: normal;
+    }
+  }
+  button {
+    margin-top: 44px;
+  }
+}

@@ -1,0 +1,23 @@
+.headingContainer {
+  justify-content: center !important;
+  align-items: center !important;
+  height: 45vh;
+  overflow: hidden;
+
+  @include tablet {
+    height: 40vh;
+  }
+  .pageHeading {
+    max-width: 1000px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 72px;
+    line-height: 92px;
+
+    @include tablet {
+      font-size: 32px;
+      line-height: 44.8px;
+    }
+  }
+}

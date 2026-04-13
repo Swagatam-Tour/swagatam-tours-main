@@ -1,0 +1,72 @@
+.item {
+  padding: 16px;
+  border-radius: 4px;
+  min-width: 323px;
+  cursor: pointer;
+  @extend %transition;
+  @include laptop {
+    min-width: 292px;
+  }
+
+  .icon {
+    min-width: 24px;
+    min-height: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    color: var(--neutral-900);
+
+    border-radius: 4px;
+    overflow: hidden;
+
+    img {
+      object-fit: contain;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  h6 {
+    line-height: 28px;
+    @extend %transition;
+    @include laptop {
+      font-size: 16px;
+    }
+  }
+  p {
+    @include laptop {
+      font-size: 12px;
+      padding-right: 34px;
+    }
+  }
+  &:hover {
+    background-color: var(--color-primary-light);
+    .icon {
+      color: var(--color-primary);
+    }
+
+    @include laptop {
+      background-color: transparent;
+    }
+  }
+  &.hover {
+    background-color: var(--color-primary-light);
+
+    @include tablet {
+      background-color: transparent;
+    }
+    .icon {
+      color: var(--color-primary);
+      @include tablet {
+        color: initial;
+      }
+    }
+  }
+
+  &.active {
+    background-color: var(--color-primary-light);
+    .icon,
+    h6 {
+      color: var(--color-primary);
+    }
+  }
+}

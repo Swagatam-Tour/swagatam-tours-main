@@ -1,0 +1,47 @@
+.button {
+  margin-top: 102px;
+  width: 100%;
+
+  @include tablet {
+    margin-top: 48px;
+  }
+}
+.slider {
+  margin-top: 40px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  border-top: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
+.card {
+  width: 609px !important;
+  @include tablet {
+    width: 100% !important;
+  }
+}
+.swiperSlider {
+  width: fit-content !important;
+}
+.desktop {
+  @include tablet {
+    display: none;
+  }
+}
+.mobile {
+  display: none;
+
+  @include tablet {
+    display: block;
+    padding: 0 16px;
+    border: none;
+
+    .card {
+      &:last-child {
+        margin-top: 24px;
+      }
+    }
+  }
+}
+.imageHeading {
+  max-width: 626px;
+}

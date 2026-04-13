@@ -1,0 +1,170 @@
+.truspilotCardV1 {
+  height: 651px;
+  width: 100%;
+  padding: 24px;
+  color: var(--color-offwhite);
+  position: relative;
+  @extend %transition;
+
+  @include tablet {
+    padding: 17px 20px;
+    height: 358px;
+  }
+  .bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: rgba(0, 0, 0, 0.4);
+  }
+  .content {
+    height: 100%;
+    z-index: 1;
+    position: relative;
+    h3 {
+      font-size: 32px;
+      line-height: 41.6px;
+
+      @include tablet {
+        font-size: 24px;
+        line-height: 31.2px;
+      }
+    }
+
+    .nameDate {
+      width: 100%;
+
+      @include tablet {
+        opacity: 1;
+      }
+
+      h5 {
+        @include tablet {
+          font-size: 14px;
+          line-height: normal;
+        }
+      }
+
+      p {
+        @include tablet {
+          font-size: 12px;
+          line-height: normal;
+        }
+      }
+    }
+    .viewMore {
+      font-size: 18px;
+      @include semibold;
+      line-height: 21.6px;
+      color: var(--color-offwhite);
+      min-height: 22px;
+      cursor: pointer;
+
+      @include tablet {
+        font-size: 12px;
+        line-height: 14.4px;
+        letter-spacing: -0.24px;
+      }
+
+      svg {
+        width: 21px;
+        height: 21px;
+
+        @include tablet {
+          width: 15px;
+          height: 15px;
+        }
+        path {
+          stroke: var(--color-offwhite) !important;
+        }
+      }
+
+      &::before {
+        background-color: var(--color-offwhite);
+      }
+
+      &:hover {
+        color: var(--color-primary) !important;
+
+        svg {
+          path {
+            stroke: var(--color-primary) !important;
+          }
+        }
+        &::before {
+          background-color: var(--color-primary);
+        }
+      }
+    }
+
+    .know {
+      a {
+        font-size: 18px;
+        line-height: 21.6px;
+        color: var(--color-offwhite);
+        min-height: 22px;
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        @include semibold;
+        @extend %transition;
+
+        @include tablet {
+          font-size: 12px;
+          line-height: 14.4px;
+          letter-spacing: -0.24px;
+          min-height: 14px;
+        }
+
+        position: relative;
+
+        &::before {
+          content: '';
+          height: 1.3px;
+          position: absolute;
+          left: 0;
+          bottom: 0;
+          background-color: var(--color-offwhite);
+          width: 100%;
+          @extend %transition;
+
+          @include tablet {
+            bottom: -2px;
+          }
+        }
+
+        &:hover {
+          color: var(--color-primary);
+        }
+      }
+
+      svg {
+        @extend %transition;
+      }
+      svg {
+        width: 21px;
+        height: 21px;
+        @include tablet {
+          width: 15px;
+          height: 15px;
+        }
+      }
+      &:hover {
+        color: var(--color-primary) !important;
+
+        svg {
+          transform: rotate(45deg);
+          will-change: transform;
+        }
+
+        a {
+          &::before {
+            background-color: var(--color-primary);
+          }
+        }
+      }
+    }
+  }
+}

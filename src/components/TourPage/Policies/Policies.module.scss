@@ -1,0 +1,11 @@
+.list {
+  > div {
+    &:not(:first-child) {
+      margin-top: 48px;
+
+      @include tablet {
+        margin-top: 0;
+      }
+    }
+  }
+}

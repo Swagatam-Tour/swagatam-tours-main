@@ -1,0 +1,39 @@
+.blockSwiperContainer {
+  position: relative;
+}
+.singleBlockSwiper {
+  :global {
+    .swiper-pagination {
+      position: absolute;
+      right: 0 !important;
+      width: fit-content !important;
+      left: 0 !important;
+      bottom: -5px !important;
+      margin: 0 auto;
+
+      @include tablet {
+      }
+    }
+    .swiper-pagination-bullet {
+      height: 4px;
+      border-radius: 0;
+      width: 20px;
+      background: var(--color-primary);
+      margin: 0 2px !important;
+      opacity: 0.5;
+      @include tablet {
+        height: 2px;
+        width: 10px;
+        margin: 0 1px !important;
+      }
+    }
+    .swiper-pagination-bullet-active {
+      background: var(--color-primary);
+      width: 40px;
+      opacity: 1;
+      @include tablet {
+        width: 15px;
+      }
+    }
+  }
+}

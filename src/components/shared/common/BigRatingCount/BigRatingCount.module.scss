@@ -1,0 +1,36 @@
+.review {
+  img {
+    @include tablet {
+      width: 120px;
+    }
+  }
+  p {
+    font-size: 50px;
+    @include semibold;
+    line-height: 70px;
+    letter-spacing: -1px;
+    text-align: center;
+    color: var(--color-primary);
+    position: relative;
+    top: -16px;
+
+    @include tablet {
+      font-size: 44px !important;
+      line-height: 51.6px;
+      letter-spacing: -0.88px;
+    }
+  }
+
+  h6 {
+    color: var(--color-primary);
+    text-align: center;
+    @include bold;
+    margin-top: -10px;
+
+    @include tablet {
+      font-size: 18px;
+      line-height: 25.2px;
+      letter-spacing: -0.36px;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+.holidayDrop {
+  padding: 32px 24px;
+  background-color: var(--color-white);
+  border-radius: 8px;
+  box-shadow: -10px 10px 20px rgba(95, 70, 52, 0.2);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+
+  a {
+    justify-content: flex-start !important;
+    width: 100%;
+
+    > div {
+      width: 100%;
+    }
+  }
+}

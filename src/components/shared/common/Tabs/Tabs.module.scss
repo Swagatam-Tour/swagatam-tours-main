@@ -1,0 +1,46 @@
+.tabsWrap {
+  @include laptop {
+    overflow-x: auto;
+  }
+  @include tablet {
+    justify-content: flex-start !important;
+  }
+  .item {
+    min-width: fit-content;
+    h6 {
+      color: var(--black-60);
+      border-right: 1px solid var(--neutral-400);
+      margin: 24px 0 24px 0;
+      padding: 0 32px 0 32px;
+      @extend %transition;
+
+      @include regular;
+      min-width: max-content;
+      @include laptop {
+        font-size: 16px !important;
+        line-height: 1 !important;
+        letter-spacing: -0.32px;
+        margin: 20px 0 20px 0;
+        padding: 0 20px 0 20px;
+      }
+    }
+
+    &:hover {
+      cursor: pointer;
+      h6 {
+        color: var(--color-primary);
+      }
+    }
+
+    &.active h6 {
+      color: var(--color-primary);
+      @include semibold;
+    }
+
+    &:last-child {
+      h6 {
+        border-right: none;
+      }
+    }
+  }
+}
